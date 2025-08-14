@@ -1,0 +1,67 @@
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f3f0e6;
+    color: #2c2c2c;
+    margin: 0;
+    padding: 0;
+    background-image: url('../assets/parchment-bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: rgba(255, 248, 230, 0.95);
+    border: 2px solid #b89b72;
+    box-shadow: 0 0 10px #5f4c2b;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    text-align: center;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    color: #4b2e14;
+}
+
+.prologue, .enigme, .narratif, .indice, .success {
+    margin: 1em 0;
+    white-space: pre-line;
+}
+
+button {
+    background-color: #5f4c2b;
+    color: #fff4e6;
+    border: none;
+    padding: 0.6em 1.2em;
+    margin: 1em 0.2em;
+    font-size: 1em;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3c2e1f;
+}
+
+select, input[type="text"] {
+    padding: 0.4em;
+    font-size: 1em;
+    border: 1px solid #b89b72;
+    border-radius: 5px;
+}
+
+.btn-suivant {
+    display: inline-block;
+    padding: 0.5em 1em;
+    background-color: #2e572e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-suivant:hover {
+    background-color: #1f3d1f;
+}
